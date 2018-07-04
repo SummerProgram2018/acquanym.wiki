@@ -35,7 +35,7 @@ Chief Architect (CA)
 *
 
 # Catherine
-Support Engineer (SE)
+Marketing Manager
 ## Strengths
 * Marketing
 * Web dev
@@ -44,7 +44,7 @@ Support Engineer (SE)
 * Backend programming
 
 # Connor/Coming
-Quality Process Engineer (QPE)
+Quality Assurance
 ## Strengths
 * 
 * 
