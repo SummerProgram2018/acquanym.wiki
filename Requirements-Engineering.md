@@ -33,19 +33,19 @@ The requirements have been enlisted below for the app used for remebering names-
 ## User Stories
 
 
-##Other / Non-functional Requirements
+## Other / Non-functional Requirements
 
-###Environmental Requirements
-
-
-###Hardware Requirements
+### Environmental Requirements
 
 
-###Additional Requirements
+### Hardware Requirements
+
+
+### Additional Requirements
 
 
 
-##User Interface Prototype
+## User Interface Prototype
 
 
 
