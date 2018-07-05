@@ -23,6 +23,11 @@ User stories have been enlisted below-
 2. As a professional I want to find a person that I met at the event such that I can remember him.
 3. As a professional I want to view nearby app user so that I know who I can connect with.
 4. As a professional I want to find a person by name so that I can add him.
+5. As a professional I want to sign in to my account so that I can view my acquaintances.
+6. As a professional I want to view my account settings so that I can update my visibility settings.
+7. As a professional I want to take notes about a recently added acquaintances so that I can remember some things about him.
+8. As a professional I want to sign in to my account so that I can use the app.
+9. As a professional I want to view my acquaintances detail so that I can remember him.  
 
 ## Other / Non-functional Requirements
 
