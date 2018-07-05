@@ -31,14 +31,12 @@ User stories have been enlisted below-
 
 ## Other / Non-functional Requirements
 
-### Environmental Requirements
-
 
 ### Hardware Requirements
-
+The user should have an android device as an app compatible for that platform is being made.
 
 ### Additional Requirements
-
+May need a data base system and an online server for storing user details.
 
 
 ## User Interface Prototype
