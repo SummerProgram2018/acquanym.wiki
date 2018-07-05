@@ -15,20 +15,7 @@ The requirements have been enlisted below for the app used for remebering names-
 
 ### Glossary
 
-
-## Use Cases
-
-### Actor and Stake Holder Table
-
-
-### Main Use Case Diagram
-
-
-### UC-1
-
-
-### UC-2
-
+Use cases are not been used because it will require detail description of functionality. We have decided to form user stories as per the time constraints.
 
 ## User Stories
 
