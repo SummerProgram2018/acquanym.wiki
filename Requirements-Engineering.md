@@ -2,7 +2,7 @@
 The requirements have been enlisted below for the app used for remebering names-
  
 ## Introduction
-
+The requirements have been decided by considering the aim of our application which is to help the user remember people who they have met.
  
 ### Goal
 
@@ -11,7 +11,7 @@ The requirements have been enlisted below for the app used for remebering names-
 
  
 ### Overview
-
+The app shall allow the user to remember the people they have met at the event by adding them as an acquaintances. 
 
 ### Glossary
 
