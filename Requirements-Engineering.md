@@ -16,7 +16,10 @@ The Map UI implementation is too complex and has been considered as being out of
 The app shall allow the user to remember the people they have met at the event by adding them as an acquaintance. 
 
 ### Use Cases
-Use cases are not been used because it will require detail description of functionality. We have decided to form user stories as per time constraints.
+Use cases are not been used because of the following reasons:
+* It will require detail description of functionality - something that is likely to change due to the nature of the project
+* Since this project is user-based, user stories provide more of a user focus (use cases focus more on the system functionality)
+* Time constraints prevent a full use case model from being designed
 
 ## User Stories
 User stories have been enlisted below-
@@ -30,22 +33,19 @@ User stories have been enlisted below-
 8. As a professional I want to sign in to my account so that I can use the app.
 9. As a professional I want to view my acquaintances detail so that I can remember him.  
 
-## Other / Non-functional Requirements
-The non functional requirements have been enlisted below-
-
-1. The app is based on an android based platform only.
-2. It is expected that our code structure will make the app effecient and reliable with quality control reviews daily.
-3. The space required for storage will be small as user data will be stored online.
-4. Heroku is used in conjunction with android studio which acts as a webserver for connecting to the data base in the 
-   internet.
-5. MYSQL contains the data of the user.  
-
+## Non-functional Requirements
+The non functional requirements have been listed below-
+1. **Efficiency** - it is expected that the algorithms and data structures used will make the app efficient
+2. **Reliability** - features of the application should be functional the majority of the time, with minimal downtime
+3. **Security** - the application should not be vulnerable to attacks from 3rd parties
+4. **Privacy** - confidential user data should not be visible to other users or applications
+5. **Simplicity** - users should be able to quickly learn how to use the application
 
 ### Hardware Requirements
 The user should have an android device as the app is only compatible with that platform for now.
 
 ### Additional Requirements
-May need a data base system and an online server for storing user details in large quantities in future.
+The web server and database have limited storage space and may need to be upgraded to store larger quantities of data in the future
 
 ## User Interface Prototype
 Link to wire frames made
