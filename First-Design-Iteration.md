@@ -5,7 +5,7 @@ By the end of this week-long iteration, we aim to have developed a prototype whi
 The team roles have been outlined on the [team page](https://github.com/SummerProgram2018/acquanym/wiki/ei8ht-ideas) and remain the same for this iteration.
 
 ## Task Management
-Tasks will be allocated and organised using a [Trello board](https://trello.com/b/6ZgzN0gE/acquanym). A screen shot of this board is shown below. It is estimated that all tasks will be completed by 13th July.
+Tasks will be allocated and organised using a [Trello board](https://trello.com/b/6ZgzN0gE/acquanym) and are estimated to be complete by 13th July.. A screen shot of this board is shown below.
 
 ![](https://i.imgur.com/hUn0arw.png)
 
