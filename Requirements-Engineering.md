@@ -32,15 +32,14 @@ User stories have been enlisted below-
 9. As a professional I want to view my acquaintances detail so that I can remember him.  
 
 ## Other / Non-functional Requirements
+The non functional requirements have been enlisted below-
 
-### Security
-Users' credentials and data should not be accessible by outside systems or people
 
-### Privacy
-Private user information should not be visible to other users
+### Hardware Requirements
+The user should have an android device as an app compatible for that platform is being made.
 
-### Efficiency
-The app should be fast and use minimal memory
+### Additional Requirements
+May need a data base system and an online server for storing user details.
 
 
 ## User Interface Prototype
