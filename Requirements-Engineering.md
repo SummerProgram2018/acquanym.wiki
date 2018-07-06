@@ -2,10 +2,12 @@
 The requirements have been enlisted below for the app used for remebering names-
  
 ## Introduction
-The requirements have been decided by considering the aim of our application which is to help the user remember people who they have met.
+The requirements have been decided by considering the aim of our application which is to help the user remember people who they have met. Our app name is "acquanym" that aims to help a person remember another person that have met an event or somewhere else. It has been considered that a large variety of professionals people will contribute being as our major user base. Non professional and leisure seeking people can also use this to remember or meet new people.
  
 ### Goal
-Our goal is to make an app that allows the user to interact with it and perform vital functions. These functions include the person being able to sign up, adding/finding users around the person as his acquaintances and viewing current acquaintances.
+Our goal is to make an app that allows the user to interact with it and perform vital functions. These functions include the person being able to sign up, add/find users around the person as his acquaintances and view current acquaintances. 
+
+The user of acquanim 
  
 ### Scope
 The Map UI implementation is too complex and has been considered as being out of scope. However our scope of work includes signing up, view current acquaintances, finding nearby users and adding them as acquaintances. Users can be searched by name or event but it is aimed to implement user searching via name for now.  
