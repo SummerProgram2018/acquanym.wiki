@@ -1,6 +1,6 @@
 ## Team Roles
 
-### Henry
+### Henry (Leader)
 Chief Scientist (CS)
 
 _Strengths:_ Networking, Efficiency (algos/data structs), Writing Tests
