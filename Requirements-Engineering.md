@@ -33,12 +33,14 @@ User stories have been enlisted below-
 
 ## Other / Non-functional Requirements
 
+### Security
+Users' credentials and data should not be accessible by outside systems or people
 
-### Hardware Requirements
-The user should have an android device as an app compatible for that platform is being made.
+### Privacy
+Private user information should not be visible to other users
 
-### Additional Requirements
-May need a data base system and an online server for storing user details.
+### Efficiency
+The app should be fast and use minimal memory
 
 
 ## User Interface Prototype
