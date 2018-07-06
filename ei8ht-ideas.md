@@ -7,6 +7,13 @@ _Strengths:_ Networking, Efficiency (algos/data structs), Writing Tests
 
 _Weaknesses:_ UI Design
 
+### Frances
+Chief Architect (CA)
+
+_Strengths:_ Report Writing, UI Design, Databases
+
+_Weaknesses:_ Writing Tests
+
 ### Adrian
 Production Engineer (PE)
 
@@ -20,13 +27,6 @@ Requirements Engineer (RE)
 _Strengths:_ UI Design, Git, Networking
 
 _Weaknesses:_ Databases
-
-### Frances
-Chief Architect (CA)
-
-_Strengths:_ Report Writing, UI Design, Databases
-
-_Weaknesses:_ Writing Tests
 
 ### Catherine
 Marketing Manager
