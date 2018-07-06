@@ -1,5 +1,3 @@
-# The ei8ht ideas Team
-
 ## Team Roles
 
 ### Henry
