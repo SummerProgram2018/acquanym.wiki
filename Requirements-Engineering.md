@@ -1,5 +1,5 @@
 # Requirements
-The requirements have been enlisted by using user stories for the app that is used for remebering names;.
+The requirements have been enlisted by using user stories for the app that is used for remebering names.
  
 ## Introduction
 The requirements have been decided by considering the aim of our application which is to help the user remember people who they have met. Our app name is "acquanym" that aims to help a person remember another person that have met an event or somewhere else. It has been considered that a large variety of professionals will contribute being as our major user base. Non professionals and leisures seeking people can also use this to remember or meet new people.
