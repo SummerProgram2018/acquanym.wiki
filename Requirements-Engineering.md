@@ -34,6 +34,10 @@ User stories have been enlisted below-
 ## Other / Non-functional Requirements
 The non functional requirements have been enlisted below-
 
+1. The app is based on an android based platform only.
+2. It is expected that our code structure will make the app effecient and reliable with quality control reviews daily.
+3. The space required for storage will be small as user data will be stored online.
+
 
 ### Hardware Requirements
 The user should have an android device as an app compatible for that platform is being made.
