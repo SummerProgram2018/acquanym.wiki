@@ -10,8 +10,15 @@ Tasks will be allocated and organised using a [Trello board](https://trello.com/
 ![](https://i.imgur.com/hUn0arw.png)
 
 ## Documentation
+* [Soft Requirements Specification](https://github.com/SummerProgram2018/acquanym/wiki/Requirements-Engineering)
+* [Soft Design Specification](www.google.com.au)
+
 ## Meeting Summaries
+*
+
 ## Retrospective
 Process, methods & tools
-## Next iteration planning
+// will be done later
 
+## Next iteration planning
+// do this later
