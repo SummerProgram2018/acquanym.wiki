@@ -10,7 +10,7 @@ Our goal is to make an app that allows the user to interact with it and perform 
 The users of acquanym will be able to remember names of people that they have met on a particular day or event. The ability to find nearby users and searching a certain user at an event makes this app unique segregating it from other networking platforms.   
  
 ### Scope
-The Map UI implementation is too complex and has been considered as being out of scope. However our scope of work includes signing up, viewing current acquaintances, finding nearby users and adding them as acquaintances. Users can be searched by name or event but it is aimed to implement user searching via name for now.  
+Our scope of work includes signing up, viewing current acquaintances, finding nearby users and adding them as acquaintances. Users can be searched by name or event but it is aimed to implement user searching via name for now.  
  
 ### Overview
 The app shall allow the user to remember the people they have met at the event by adding them as an acquaintance. 
