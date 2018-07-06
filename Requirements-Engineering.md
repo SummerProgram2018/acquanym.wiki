@@ -5,10 +5,10 @@ The requirements have been enlisted below for the app used for remebering names-
 The requirements have been decided by considering the aim of our application which is to help the user remember people who they have met.
  
 ### Goal
-
+Our goal is to make an app that allows the user to interact with it and perform basic functions. These functions include the person able to sign up and add/find users around the person as his acquaintances. 
  
 ### Scope
-
+The Map UI implementation is too complex and has been considered as being out of scope. However our scope of work includes signing up, finding nearby users and adding them as acquaintances.  
  
 ### Overview
 The app shall allow the user to remember the people they have met at the event by adding them as an acquaintances. 
