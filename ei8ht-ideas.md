@@ -51,7 +51,7 @@ _Weaknesses:_ Databases
 
 ## Team Values
 1. Integrity
-2. Hoesty
+2. Honesty
 3. Forward thinking
 4. Thinking outside the box
 5. Dedication to the project
