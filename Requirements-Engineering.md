@@ -48,9 +48,9 @@ The user should have an android device as the app is only compatible with that p
 The web server and database have limited storage space and may need to be upgraded to store larger quantities of data in the future
 
 ## User Interface Prototype
-Link to wire frames made
-
 ![](https://i.imgur.com/2HIWqrF.jpg)
+![](https://i.imgur.com/R1Wk7yq.jpg)
+![](https://i.imgur.com/z0mvNSY.jpg)
 
 
 
