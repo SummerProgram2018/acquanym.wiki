@@ -7,7 +7,7 @@ The team roles have been outlined on the [team page](https://github.com/SummerPr
 ## Task Management
 Tasks will be allocated and organised using a [Trello board](https://trello.com/b/6ZgzN0gE/acquanym).
 
-![](https://imgur.com/hUn0arw)
+[](https://imgur.com/hUn0arw)
 
 Total estimation
 Screen shots
