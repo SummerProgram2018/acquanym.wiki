@@ -1,23 +1,22 @@
 # Requirements
-The requirements have been enlisted below for the app used for remebering names-
+The requirements have been enlisted by using user stories for the app that is used for remebering names;.
  
 ## Introduction
-The requirements have been decided by considering the aim of our application which is to help the user remember people who they have met. Our app name is "acquanym" that aims to help a person remember another person that have met an event or somewhere else. It has been considered that a large variety of professionals people will contribute being as our major user base. Non professional and leisure seeking people can also use this to remember or meet new people.
+The requirements have been decided by considering the aim of our application which is to help the user remember people who they have met. Our app name is "acquanym" that aims to help a person remember another person that have met an event or somewhere else. It has been considered that a large variety of professionals will contribute being as our major user base. Non professionals and leisures seeking people can also use this to remember or meet new people.
  
 ### Goal
-Our goal is to make an app that allows the user to interact with it and perform vital functions. These functions include the person being able to sign up, add/find users around the person as his acquaintances and view current acquaintances. 
+Our goal is to make an app that allows the user to interact with it and perform vital functions. These functions include the person being able to sign up, add/find users around the person to make their acquaintances and view current acquaintances. 
 
-The users of acquanym will be able to remember names of people that they have met on a particular day or event. The ability to find nearby users and search for a person at an event makes this app unique segregating it from other networking platforms.   
+The users of acquanym will be able to remember names of people that they have met on a particular day or event. The ability to find nearby users and searching a certain user at an event makes this app unique segregating it from other networking platforms.   
  
 ### Scope
-The Map UI implementation is too complex and has been considered as being out of scope. However our scope of work includes signing up, view current acquaintances, finding nearby users and adding them as acquaintances. Users can be searched by name or event but it is aimed to implement user searching via name for now.  
+The Map UI implementation is too complex and has been considered as being out of scope. However our scope of work includes signing up, viewing current acquaintances, finding nearby users and adding them as acquaintances. Users can be searched by name or event but it is aimed to implement user searching via name for now.  
  
 ### Overview
 The app shall allow the user to remember the people they have met at the event by adding them as an acquaintance. 
 
-### Glossary
-
-Use cases are not been used because it will require detail description of functionality. We have decided to form user stories as per the time constraints.
+### Use Cases
+Use cases are not been used because it will require detail description of functionality. We have decided to form user stories as per time constraints.
 
 ## User Stories
 User stories have been enlisted below-
@@ -43,11 +42,10 @@ The non functional requirements have been enlisted below-
 
 
 ### Hardware Requirements
-The user should have an android device as an app compatible for that platform is being made.
+The user should have an android device as the app is only compatible with that platform for now.
 
 ### Additional Requirements
-May need a data base system and an online server for storing user details.
-
+May need a data base system and an online server for storing user details in large quantities in future.
 
 ## User Interface Prototype
 Link to wire frames made
