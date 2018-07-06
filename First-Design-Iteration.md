@@ -14,7 +14,7 @@ Tasks will be allocated and organised using a [Trello board](https://trello.com/
 * [Soft Design Specification](www.google.com.au)
 
 ## Meeting Summaries
-*
+* [6th July 2018](https://github.com/SummerProgram2018/acquanym/wiki/Meeting-6th-July-Minutes)
 
 ## Retrospective
 Process, methods & tools
