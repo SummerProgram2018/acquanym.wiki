@@ -51,8 +51,13 @@ _Weaknesses:_ Databases
 
 ## Team Values
 1. Integrity
-2. Forward and lateral thinking
-3. Honest hard work
+2. Hoesty
+3. Forward thinking
+4. Thinking outside the box
+5. Dedication to the project
+6. Regular communication
+7. Staying organised
+8. Having fun
 
 ## Team Communication
 Development is discussed at daily meetings and is managed through a Trello board. 
