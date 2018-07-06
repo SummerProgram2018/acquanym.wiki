@@ -7,13 +7,13 @@ The requirements have been decided by considering the aim of our application whi
 ### Goal
 Our goal is to make an app that allows the user to interact with it and perform vital functions. These functions include the person being able to sign up, add/find users around the person as his acquaintances and view current acquaintances. 
 
-The user of acquanim 
+The users of acquanym will be able to remember names of people that they have met on a particular day or event. The ability to find nearby users and search for a person at an event makes this app unique segregating it from other networking platforms.   
  
 ### Scope
 The Map UI implementation is too complex and has been considered as being out of scope. However our scope of work includes signing up, view current acquaintances, finding nearby users and adding them as acquaintances. Users can be searched by name or event but it is aimed to implement user searching via name for now.  
  
 ### Overview
-The app shall allow the user to remember the people they have met at the event by adding them as an acquaintances. 
+The app shall allow the user to remember the people they have met at the event by adding them as an acquaintance. 
 
 ### Glossary
 
