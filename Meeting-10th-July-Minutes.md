@@ -5,6 +5,7 @@ Objectives:
 Agenda items:
 * Lateness to class
 * Using github (merging and pushing regularly)
+* Work in sessions
 * UI progress
 * Login progress
 * Database progress
