@@ -2,6 +2,14 @@ Objectives:
 * Discuss what has been done
 * Prioritise next tasks given the limited time frame
 
+Agenda items:
+* Lateness to class
+* Using github (merging and pushing regularly)
+* UI progress
+* Login progress
+* Database progress
+* Planning the next week
+
 Complete:
 * Henry
 * Adrian
