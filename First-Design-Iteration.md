@@ -15,6 +15,7 @@ Tasks will be allocated and organised using a [Trello board](https://trello.com/
 
 ## Meeting Summaries
 * [6th July 2018](https://github.com/SummerProgram2018/acquanym/wiki/Meeting-6th-July-Minutes)
+* [10th July 2018](https://github.com/SummerProgram2018/acquanym/wiki/Meeting-10th-July-Minutes)
 
 ## Retrospective
 Process, methods & tools
