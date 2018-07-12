@@ -50,6 +50,21 @@ User stories have been listed below:
 9. As a professional I want to view my acquaintances detail so that I can remember him.  
 
 ## Non-functional Requirements
+* 5.1 Environmental Requirements
+We use a variety of software tools and development environments to create Acquanym
+
+| **Tool** | **Description** | **Used For** |
+| --- | --- | --- |
+| GitHub |  | Maintaining complete and up-to-date source code |
+|Andriod Studio|  |  |
+| Source Tree| A free Git client  | |
+|Database |  |   |
+
+
+
+
+
+
 The non functional requirements have been listed below-
 1. **Efficiency** - it is expected that the algorithms and data structures used will make the app efficient
 2. **Reliability** - features of the application should be functional the majority of the time, with minimal downtime
