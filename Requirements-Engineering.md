@@ -1,17 +1,22 @@
 # Requirements
-The requirements have been enlisted by using user stories for the app that is used for remebering names.
- 
 ## Introduction
-The requirements have been decided by considering the aim of our application which is to help the user remember people who they have met. Our app name is "acquanym" that aims to help a person remember another person that have met an event or somewhere else. It has been considered that a large variety of professionals will contribute being as our major user base. Non professionals and leisures seeking people can also use this to remember or meet new people.
+This requirements specification is based on the app "Acquanym"; an application designed to assist users with remembering people who they have recently met.
  
 ### Goal
-Our goal is to make an app that allows the user to interact with it and perform vital functions. These functions include the person being able to sign up, add/find users around the person to make their acquaintances and view current acquaintances. 
-
-The users of acquanym will be able to remember names of people that they have met on a particular day or event. The ability to find nearby users and searching a certain user at an event makes this app unique segregating it from other networking platforms.   
+Acquanym assists users with developing and maintaining relationships with people they have recently met. This is achieved by alerting users to their acquaintance's location and distance, sharing basic details between acquaintances, and allowing users to write notes about their acquaintance. The app also assists users with meeting new people by listing other users within the immediate area. This project will contribute to further connecting people together and assist users with forming more meaningful relationships with others.
  
 ### Scope
-Our scope of work includes signing up, viewing current acquaintances, finding nearby users and adding them as acquaintances. Users can be searched by name or event but it is aimed to implement user searching via name for now.  
+There are three main functions that constitute the scope of Acquanym: a map displaying nearby contacts and lists detailing 
+
+The map function of Acquanym displays nearby acquaintances and updates their location over time. This assists users with locating nearby acquaintances.
+
+
+The user list function helps users find nearby users or to search for a specific user. The distance from each user is displayed and users can be filtered out according to distance. 
+
+The acquaintance list function assists with searching for a specific acquaintance. Similar to the user list, acquaintances can be filtered according to distance.
  
+Functions outside the scope of the product but were considered included augmented reality support to assist users with locating other users, a list of recommended acquaintances, the ability to 'upgrade' relationships from acquaintance to friend, and integration of Facebook events.
+
 ### Overview
 The app shall allow the user to remember the people they have met at the event by adding them as an acquaintance. 
 
