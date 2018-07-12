@@ -13,8 +13,7 @@ settings:
 logout:
 
 **UML Modeling**
-http://wx3.sinaimg.cn/mw690/0060lm7Tly1ft6whho9fmj30rm0j3ta8.jpg
-
+![](http://wx3.sinaimg.cn/mw690/0060lm7Tly1ft6whho9fmj30rm0j3ta8.jpg)
 **Deployment Diagrams**
 
 
@@ -25,6 +24,9 @@ http://wx3.sinaimg.cn/mw690/0060lm7Tly1ft6whho9fmj30rm0j3ta8.jpg
 
 
 **Persistence**
+There are lots of elements to show the persistence.
+
+
 
 **Non-functional Requirements**
 
