@@ -5,12 +5,12 @@ Acquanym is an app designed for someone easily forget , in order to help the use
 We need to sign up before use our APP. Otherwise we also support two interfaces to sign up our APP(wechat & facebook).
 After that we designed some functions.
 We separate into 6 functions : 
-search users: we can search users by name and event.
-nearby users:  find someone nearby supported by Google map.
-my acquantinces : show the list and details of your acquantinces.
-my account: show some details of the user.
-settings: 
-logout:
+* search users: we can search users by name and event.
+* nearby users:  find someone nearby supported by Google map.
+* my acquantinces : show the list and details of your acquantinces.
+* my account: show some details of the user.*
+* settings: 
+* logout:
 
 **UML Modeling**
 ![](http://wx3.sinaimg.cn/mw690/0060lm7Tly1ft6whho9fmj30rm0j3ta8.jpg)
@@ -24,7 +24,7 @@ logout:
 
 
 **Persistence**
-There are lots of elements to show the persistence.
+* There are lots of elements to show the persistence.
 
 
 
