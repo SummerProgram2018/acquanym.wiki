@@ -1,6 +1,6 @@
-# Requirements
+# Soft Requirements Specification
 ## Introduction
-This requirements specification is based on the app "Acquanym"; an application designed to assist users with remembering people who they have recently met.
+This requirements specification is based on the app "Acquanym"; an application designed to assist users with remembering people who they have recently met. Within this section, readers will find the overall goal of Acquanym, the project scope detailing all the functionality of Acquanym, and an overview of the app.
  
 ### Goal
 Acquanym assists users with developing and maintaining relationships with people they have recently met. This is achieved by alerting users to their acquaintance's location and distance, sharing basic details between acquaintances, and allowing users to write notes about their acquaintance. The app also assists users with meeting new people by listing other users within the immediate area. This project will contribute to further connecting people together and assist users with forming more meaningful relationships with others.
@@ -9,7 +9,6 @@ Acquanym assists users with developing and maintaining relationships with people
 There are three main functions that constitute the scope of Acquanym: a map displaying nearby contacts and lists detailing 
 
 The map function of Acquanym displays nearby acquaintances and updates their location over time. This assists users with locating nearby acquaintances.
-
 
 The user list function helps users find nearby users or to search for a specific user. The distance from each user is displayed and users can be filtered out according to distance. 
 
@@ -27,7 +26,7 @@ Use cases are not been used because of the following reasons:
 * Time constraints prevent a full use case model from being designed
 
 ## User Stories
-User stories have been enlisted below-
+User stories have been listed below:
 1. As a professional I want to find my acquaintances around me such that I can meet them.
 2. As a professional I want to find a person that I met at the event such that I can remember him.
 3. As a professional I want to view nearby app user so that I know who I can connect with.
