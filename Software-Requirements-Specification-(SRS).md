@@ -1,6 +1,7 @@
 # Software Requirements Specification
 ## Risk Assessment
 |Risk|Severity|Solution|
+|---|---|---|
 |Inexperience with Software|High|Ensure team communicates effectively to reduce confusion|
 |Time Constraint|High|Ensure team members are assigned tasks and communicate|
 |Distracting Work Environment|Low|Use of non-distracting work spaces|
