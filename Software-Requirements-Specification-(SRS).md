@@ -10,7 +10,7 @@
 |Risk 06|Requirements that specify something never done before or beyond the experience of program personne|-|
 
 
-# Soft Requirements Specification> 
+# Software Requirements Specification
 ## Introduction
 This requirements specification is based on the app "Acquanym"; an application designed to assist users with remembering people who they have recently met. Within this section, readers will find the overall goal of Acquanym, the project scope detailing all the functionality of Acquanym, and an overview of the app.
  
@@ -18,7 +18,7 @@ This requirements specification is based on the app "Acquanym"; an application d
 Acquanym assists users with developing and maintaining relationships with people they have recently met. This is achieved by alerting users to their acquaintance's location and distance, sharing basic details between acquaintances, and allowing users to write notes about their acquaintance. The app also assists users with meeting new people by listing other users within the immediate area. This project will contribute to further connecting people together and assist users with forming more meaningful relationships with others.
  
 ### Scope
-There are three main functions that constitute the scope of Acquanym: a map displaying nearby contacts and lists detailing 
+There are three main functions that constitute the scope of Acquanym: a map displaying nearby contacts and lists detailing nearby users and acquaintances. 
 
 The map function of Acquanym displays nearby acquaintances and updates their location over time. This assists users with locating nearby acquaintances.
 
@@ -39,13 +39,13 @@ Use cases have not been used for the following reasons:
 
 ## User Stories
 User stories have been listed below:
-1. I want to find my acquaintances around me such that I can meet them.
-2. I want to find a person that I've encountered so I can remember them.
+1. I want to locate my acquaintances around me so that I can meet them.
+2. I want to find people I've encountered so that I can remember them.
 3. I want to view nearby app users so that I know who I can connect with.
-4. I want to find a person by name so that I can add him.
+4. I want to find a person by name so that I can add them.
 5. I want to sign in to my account so that I can view my acquaintances.
 6. I want to view my account settings so that I can update my visibility settings.
-7. I want to take notes about a recently added acquaintances so that I can remember details about them.
+7. I want to take notes about a recently added acquaintance so that I can remember details about them.
 8. I want to view my acquaintances' details so that I can remember them.  
 
 ## Non-functional Requirements
