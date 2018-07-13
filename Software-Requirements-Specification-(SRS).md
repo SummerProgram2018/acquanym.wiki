@@ -1,15 +1,3 @@
-# Prototype and Risk Status
-## Risk Table
-|Ref. #|Risk|solution|
-|---|---|---|
-|Risk 01|Project personnel have not used the development system before|Try our best to get over those problems |
-|Risk 02|Facebook connections   |Still waitting to be fixed|
-|Risk 03|Wechat Code mix with master |Still waitting to be combine together|
-|Risk 04|design and implentments a bit hard to achieve |-|
-|Risk 05|Work Environment|Sovo's problems|
-|Risk 06|Requirements that specify something never done before or beyond the experience of program personne|-|
-
-
 # Software Requirements Specification
 ## Introduction
 This requirements specification is based on the app "Acquanym"; an application designed to assist users with remembering people who they have recently met. Within this section, readers will find the overall goal of Acquanym, the project scope detailing all the functionality of Acquanym, and an overview of the app.
