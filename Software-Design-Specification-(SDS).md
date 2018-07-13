@@ -7,15 +7,14 @@ We separate into 6 functions :
 * search users: we can search users by name and event.
 * nearby users:  find someone nearby supported by Google map.
 * my acquantinces : show the list and details of your acquantinces.
-* my account: show some details of the user.*
-* settings: 
-* logout:
+* my account: show some details of the user
+* settings: set some details
+* logout: for another login 
 
 **UML Modeling**
 ![](http://wx3.sinaimg.cn/mw690/0060lm7Tly1ft6whho9fmj30rm0j3ta8.jpg)
 **Deployment Diagrams**
-
-
+![](http://wx4.sinaimg.cn/mw690/0060lm7Tly1ft7zm59akzj30r80j4js8.jpg)
 **CRC Cards & Class Diagrams**
 
 
@@ -24,7 +23,9 @@ We separate into 6 functions :
 
 **Persistence**
 * There are lots of elements to show the persistence.
-
+| **Persistent Object** | **Description** |
+| --- | --- |
+| User Information |  We use database to storage information,so user's information is stored steadily which include username,password and some basic details |
 
 
 **Non-functional Requirements**
