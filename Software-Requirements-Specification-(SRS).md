@@ -48,6 +48,7 @@ User stories have been listed below:
 ## Non-functional Requirements
 * 5.1 Environmental Requirements
 A variety of software tools and development environments have been used to create Acquanym.
+### Software Tools
 |Tool|Description|Function|
 |---|---|---|
 |GitHub|Web-based hosting service for version control using Git|Up-to-date source code and version control|
