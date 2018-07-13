@@ -32,22 +32,21 @@ Functions outside the scope of the product but were considered included augmente
 The app shall allow the user to remember the people they have met at the event by adding them as an acquaintance. 
 
 ### Use Cases
-Use cases are not been used because of the following reasons:
+Use cases have not been used for the following reasons:
 * It will require detail description of functionality - something that is likely to change due to the nature of the project
 * Since this project is user-based, user stories provide more of a user focus (use cases focus more on the system functionality)
 * Time constraints prevent a full use case model from being designed
 
 ## User Stories
 User stories have been listed below:
-1. As a professional I want to find my acquaintances around me such that I can meet them.
-2. As a professional I want to find a person that I met at the event such that I can remember him.
-3. As a professional I want to view nearby app user so that I know who I can connect with.
-4. As a professional I want to find a person by name so that I can add him.
-5. As a professional I want to sign in to my account so that I can view my acquaintances.
-6. As a professional I want to view my account settings so that I can update my visibility settings.
-7. As a professional I want to take notes about a recently added acquaintances so that I can remember some things about him.
-8. As a professional I want to sign in to my account so that I can use the app.
-9. As a professional I want to view my acquaintances detail so that I can remember him.  
+1. I want to find my acquaintances around me such that I can meet them.
+2. I want to find a person that I've encountered so I can remember them.
+3. I want to view nearby app users so that I know who I can connect with.
+4. I want to find a person by name so that I can add him.
+5. I want to sign in to my account so that I can view my acquaintances.
+6. I want to view my account settings so that I can update my visibility settings.
+7. I want to take notes about a recently added acquaintances so that I can remember details about them.
+8. I want to view my acquaintances' details so that I can remember them.  
 
 ## Non-functional Requirements
 * 5.1 Environmental Requirements
@@ -59,11 +58,6 @@ We use a variety of software tools and development environments to create Acquan
 |Andriod Studio|  |  |
 | Source Tree| A free Git client  | |
 |Database |  |   |
-
-
-
-
-
 
 The non functional requirements have been listed below-
 1. **Efficiency** - it is expected that the algorithms and data structures used will make the app efficient
