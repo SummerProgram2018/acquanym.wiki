@@ -47,13 +47,13 @@ User stories have been listed below:
 
 ## Non-functional Requirements
 * 5.1 Environmental Requirements
-We use a variety of software tools and development environments to create Acquanym
-| **Tool** | **Description** | **Used For** |
-| --- | --- | --- |
-| GitHub | web-based hosting service for version control using Git | up-to-date source code |
-|Android Studio| official integrated development environment for Google's Android operating system | the development of our app |
-| Source Tree| develops products for software developers, project managers, and content management |perfect our source code |
-|MySQL |an enterprise-grade MySQL database service | storage our user's details |
+A variety of software tools and development environments have been used to create Acquanym.
+|Tool|Description|Function|
+|---|---|---|
+|GitHub|Web-based hosting service for version control using Git|Up-to-date source code and version control|
+|Android Studio|Official integrated development environment for Google's Android operating system|App Development|
+|Source Tree|Develops products for software developers, project managers, and content management|Maintains version control|
+|MySQL|An enterprise-grade MySQL database service |Stores user data|
 
 The non functional requirements have been listed below-
 1. **Efficiency** - it is expected that the algorithms and data structures used will make the app efficient
