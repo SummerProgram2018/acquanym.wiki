@@ -28,7 +28,7 @@ We separate into 6 functions :
 
 
 **CRC Cards & Class Diagrams**
-
+![](http://wx4.sinaimg.cn/mw690/0060lm7Tly1ft7zm59akzj30r80j4js8.jpg)
 
 **Behaviour : Sequence and/or State Diagrams**
 
