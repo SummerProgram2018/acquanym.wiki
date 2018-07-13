@@ -1,10 +1,12 @@
 # Software Requirements Specification
 ## Risk Assessment
 |Risk|Severity|Solution|
-|---|---|---|
+|--|---|---|
 |Inexperience with Software|High|Ensure team communicates effectively to reduce confusion|
 |Time Constraint|High|Ensure team members are assigned tasks and communicate|
 |Distracting Work Environment|Low|Use of non-distracting work spaces|
+|Version Control Discrepancies|Medium|Use of programs such as Github and SourceTree to reduce issues|
+|Unrealistic Goals|Medium|Ensure that all goals are initially attainable and reevaluate practicality of goals| 
 
 ## Introduction
 This requirements specification is based on the app "Acquanym"; an application designed to assist users with remembering people who they have recently met. Within this section, readers will find the overall goal of Acquanym, the project scope detailing all the functionality of Acquanym, and an overview of the app.
