@@ -1,15 +1,15 @@
 **Introduction and Document Goals**
-Acquanym is an app designed for someone easily forget , in order to help the user remember people who they have met. So we aim to help a person remember another person that have met before.
+Acquanym is an app designed for helping users remember people who they have met. The app aims to help a person remember another person that have met before.
 
-We need to sign up before use our APP. Otherwise we also support two interfaces to sign up our APP(wechat & facebook).
-After that we designed some functions.
-We separate into 6 functions : 
-* search users: we can search users by name and event.
-* nearby users:  find someone nearby supported by Google map.
-* my acquantinces : show the list and details of your acquantinces.
-* my account: show some details of the user
-* settings: set some details
-* logout: for another login 
+To begin, the user signs in using either the in-built sign in page or through intergrated services such as Facebook or WeChat. If the user does not have a pre-existing account, the app allows them to sign-up.
+Once signed in, the user is brought to a main screen with several options.
+These can be separated into 6 different functions: 
+* Search users: Users can be searched by name and filtered depending on distance. Users can also be added.
+* Nearby users: Nearby acquaintances can be found on a screen with integrated Google Maps.
+* My Acquaintances: Acquaintances can be searched by name and filtered depending on distance.
+* My Account: The user's own profile can be displayed and edited.
+* Settings: User settings can be edited.
+* Logout: User is signed out of the app.
 
 **UML Modeling**
 ![](http://wx3.sinaimg.cn/mw690/0060lm7Tly1ft6whho9fmj30rm0j3ta8.jpg)
