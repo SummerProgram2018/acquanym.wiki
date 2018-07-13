@@ -26,7 +26,7 @@ The acquaintance list function assists with searching for a specific acquaintanc
 Functions outside the scope of the product but were considered included augmented reality support to assist users with locating other users, a list of recommended acquaintances, the ability to 'upgrade' relationships from acquaintance to friend, and integration of Facebook events.
 
 ### Overview
-The app shall allow the user to remember the people they have met at the event by adding them as an acquaintance. 
+Acquanym assists users with remembering people they have recently met. This is achieved by adding other users as "Acquaintances" and taking notes on people you've recently met. 
 
 ### Use Cases
 Use cases have not been used for the following reasons:
