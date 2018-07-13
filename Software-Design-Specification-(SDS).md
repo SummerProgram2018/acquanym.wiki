@@ -23,6 +23,7 @@ These can be separated into 6 different functions:
 
 **Persistence**
 * There are lots of elements to show the persistence.
+* 
 | **Persistent Object** | **Description** |
 | --- | --- |
 | User Information |  We use database to storage information,so user's information is stored steadily which include username,password and some basic details |
